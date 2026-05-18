@@ -1,0 +1,7 @@
+C:\Users\Ученик_6\source\repos\ConsoleApp24\bin\Debug\ConsoleApp24.exe.config
+C:\Users\Ученик_6\source\repos\ConsoleApp24\bin\Debug\ConsoleApp24.exe
+C:\Users\Ученик_6\source\repos\ConsoleApp24\bin\Debug\ConsoleApp24.pdb
+C:\Users\Ученик_6\source\repos\ConsoleApp24\obj\Debug\ConsoleApp24.csproj.AssemblyReference.cache
+C:\Users\Ученик_6\source\repos\ConsoleApp24\obj\Debug\ConsoleApp24.csproj.CoreCompileInputs.cache
+C:\Users\Ученик_6\source\repos\ConsoleApp24\obj\Debug\ConsoleApp24.exe
+C:\Users\Ученик_6\source\repos\ConsoleApp24\obj\Debug\ConsoleApp24.pdb

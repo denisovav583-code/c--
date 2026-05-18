@@ -1,0 +1,7 @@
+C:\Users\Ученик_6\source\repos\ConsoleApp21\bin\Debug\ConsoleApp21.exe.config
+C:\Users\Ученик_6\source\repos\ConsoleApp21\bin\Debug\ConsoleApp21.exe
+C:\Users\Ученик_6\source\repos\ConsoleApp21\bin\Debug\ConsoleApp21.pdb
+C:\Users\Ученик_6\source\repos\ConsoleApp21\obj\Debug\ConsoleApp21.csproj.AssemblyReference.cache
+C:\Users\Ученик_6\source\repos\ConsoleApp21\obj\Debug\ConsoleApp21.csproj.CoreCompileInputs.cache
+C:\Users\Ученик_6\source\repos\ConsoleApp21\obj\Debug\ConsoleApp21.exe
+C:\Users\Ученик_6\source\repos\ConsoleApp21\obj\Debug\ConsoleApp21.pdb
